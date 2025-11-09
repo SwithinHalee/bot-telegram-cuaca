@@ -1,0 +1,9 @@
+# Virtual Environment
+venv/
+
+# File .env yang berisi rahasia
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
